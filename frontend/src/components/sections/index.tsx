@@ -77,7 +77,7 @@ export function OfferingGrid({
 export function caseThumb(c: CaseStudy) {
   const bySlug: Record<string, string> = {
     'ai-voice-receptionist-platform': 'voice',
-    'ai-dental-practice-workspace': 'voice',
+    'ai-dental-practice-workspace': 'dental',
     'computer-vision-exercise-coach': 'waves',
     'warehouse-inventory-platform': 'logistics',
     'retail-commerce-fulfilment': 'cubes',
