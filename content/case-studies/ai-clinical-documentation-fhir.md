@@ -1,5 +1,6 @@
 ---
 slug: ai-clinical-documentation-fhir
+enquiry_label: AI clinical documentation
 title: AI clinical documentation with FHIR interoperability
 order: 2
 seo_title: AI Clinical Documentation & FHIR Case Study | AVRIX

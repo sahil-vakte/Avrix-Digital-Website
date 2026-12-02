@@ -1,5 +1,6 @@
 ---
 slug: field-services-crm
+enquiry_label: Field services & CRM
 title: Field services management and CRM
 order: 11
 seo_title: Field Services CRM Case Study | AVRIX

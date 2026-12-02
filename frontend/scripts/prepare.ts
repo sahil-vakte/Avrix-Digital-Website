@@ -4,7 +4,29 @@ import { loadContent } from '../src/content/loader';
 import { prepareBrandAssets } from './brand-assets';
 fs.mkdirSync('src/content', { recursive: true });
 const data = loadContent();
-for (const collection of ['pages', 'legal', 'services', 'solutions', 'industries', 'posts'] as const) {
+// Keep API validation aligned with the exact service and case-study choices in this build.
+fs.writeFileSync(
+  '../backend/enquiries/topic_choices.json',
+  JSON.stringify(
+    [
+      ...new Set([
+        ...data.offerings.map((item) => (item.slug === 'index' ? item.pillar : item.slug)),
+        ...data.services.map((item) => item.slug),
+        ...data.caseStudies.map((item) => `case-study:${item.slug}`),
+      ]),
+    ],
+    null,
+    2,
+  ) + '\n',
+);
+for (const collection of [
+  'pages',
+  'legal',
+  'services',
+  'solutions',
+  'industries',
+  'posts',
+] as const) {
   const bodies = Object.fromEntries(
     data[collection].map((p) => [p.slug, { html: p.html, toc: p.toc }]),
   );

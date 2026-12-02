@@ -1,5 +1,6 @@
 ---
 slug: ai-voice-receptionist-platform
+enquiry_label: AI voice receptionist
 title: AI voice receptionist platform for multi-location businesses
 order: 1
 seo_title: AI Voice Receptionist Platform Case Study | AVRIX

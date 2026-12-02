@@ -1,5 +1,6 @@
 ---
 slug: ai-marketing-automation-mcp
+enquiry_label: AI marketing automation
 title: AI marketing automation and MCP platform
 order: 3
 seo_title: AI Marketing Automation & MCP Case Study | AVRIX

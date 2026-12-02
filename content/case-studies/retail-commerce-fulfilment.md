@@ -1,5 +1,6 @@
 ---
 slug: retail-commerce-fulfilment
+enquiry_label: Retail & fulfilment
 title: Retail commerce connected to fulfilment
 order: 7
 seo_title: Retail Commerce & Fulfilment Case Study | AVRIX

@@ -1,5 +1,6 @@
 ---
 slug: ai-dental-practice-workspace
+enquiry_label: AI dental practice platform
 title: AI dental practice platform, from first call to signed note
 h1: From missed calls to signed notes in one *dental practice platform*
 art: /media/art/hero-dental.svg

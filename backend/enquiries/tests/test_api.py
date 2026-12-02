@@ -26,6 +26,20 @@ def test_solution_enquiry(api, payload, solution):
     assert Enquiry.objects.get().services == [solution]
 
 
+@pytest.mark.parametrize("topic,source", [
+    ("ai-voice-agents", "/ai-solutions/ai-voice-agents/"),
+    ("api-security-testing", "/services/api-security-testing/"),
+    ("case-study:ai-dental-practice-workspace", "/case-studies/ai-dental-practice-workspace/"),
+])
+def test_exact_topic_and_source_survive_submission(api, payload, topic, source):
+    payload.update(services=[topic], source_page=source)
+    response = api.post("/api/enquiries/", payload, format="json")
+    assert response.status_code == 201
+    enquiry = Enquiry.objects.get()
+    assert enquiry.services == [topic]
+    assert enquiry.source_page == source
+
+
 @pytest.mark.parametrize("origin", ["http://localhost:5173", "http://127.0.0.1:5173"])
 def test_local_frontend_cors_preflight(api, settings, origin):
     from config.settings import dev
