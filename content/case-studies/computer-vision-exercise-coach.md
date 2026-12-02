@@ -1,5 +1,6 @@
 ---
 slug: computer-vision-exercise-coach
+enquiry_label: Computer vision exercise coach
 title: Real-time computer vision exercise coach
 order: 5
 seo_title: Computer Vision Exercise Coach Case Study | AVRIX

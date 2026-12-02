@@ -1,3 +1,7 @@
+import json
+from pathlib import Path
+
+
 SERVICES = [
     "performance-marketing",
     "ga4-consulting",
@@ -19,6 +23,7 @@ SERVICES = [
     "security-products",
     "not-sure",
 ]
+SERVICES = list(dict.fromkeys(SERVICES + json.loads(Path(__file__).with_name('topic_choices.json').read_text())))
 BUDGETS = ["under-1k", "1k-3k", "3k-5k", "5k-10k", "10k-plus", "monthly-retainer", "not-sure"]
 TIMELINES = ["asap", "1-3-months", "3-6-months", "exploring"]
 CONTACTS = ["email", "phone", "video-call"]

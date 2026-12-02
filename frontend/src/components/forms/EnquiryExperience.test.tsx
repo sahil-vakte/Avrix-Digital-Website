@@ -77,11 +77,23 @@ it('uses a call preference from a call trigger and supports native Escape dismis
   );
   fireEvent.click(screen.getByRole('link', { name: /Book a call/ }));
   await screen.findByRole('form', { name: 'Project enquiry' });
-  expect(screen.getByText('managed-soc')).toBeTruthy();
+  expect(screen.getByText('managed-security')).toBeTruthy();
   expect(screen.getByText('video-call')).toBeTruthy();
   fireEvent(screen.getByRole('dialog'), new Event('cancel', { bubbles: true }));
   await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
   expect(document.body.style.overflow).toBe('');
+});
+
+it.each([
+  ['/ai-solutions/ai-voice-agents/', 'ai-voice-agents'],
+  ['/digital-transformation/ux-product-design/', 'ux-product-design'],
+  ['/services/api-security-testing/', 'api-security-testing'],
+  ['/case-studies/ai-dental-practice-workspace/', 'case-study:ai-dental-practice-workspace'],
+])('keeps the exact topic from %s when opening a CTA', async (path, topic) => {
+  wrap(path);
+  fireEvent.click(screen.getByRole('link', { name: /Discuss project/ }));
+  await screen.findByRole('form', { name: 'Project enquiry' });
+  expect(screen.getByText(topic)).toBeTruthy();
 });
 
 it('keeps Contact enquiries on the page and focuses the inline form', () => {

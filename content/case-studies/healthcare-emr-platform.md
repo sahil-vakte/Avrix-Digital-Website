@@ -1,5 +1,6 @@
 ---
 slug: healthcare-emr-platform
+enquiry_label: Healthcare EMR platform
 title: Healthcare EMR experience platform
 order: 9
 seo_title: Healthcare EMR Platform Case Study | AVRIX

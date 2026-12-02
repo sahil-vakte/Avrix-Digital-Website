@@ -1,5 +1,6 @@
 ---
 slug: learning-management-platform
+enquiry_label: Learning & virtual classrooms
 title: Learning management and virtual classroom platform
 order: 10
 seo_title: Learning Management Platform Case Study | AVRIX

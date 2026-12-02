@@ -210,6 +210,7 @@ export const caseStudySchema = z.object({
   ...meta,
   slug: text.regex(/^[a-z0-9-]+$/),
   title: text,
+  enquiry_label: text.max(60).optional(),
   h1: text.optional(),
   art: text.optional(),
   order: z.number().int(),

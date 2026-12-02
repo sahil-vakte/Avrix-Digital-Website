@@ -1,5 +1,6 @@
 ---
 slug: warehouse-inventory-platform
+enquiry_label: Warehouse & inventory
 title: Warehouse and inventory management platform
 order: 6
 seo_title: Warehouse & Inventory Platform Case Study | AVRIX

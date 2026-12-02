@@ -1,5 +1,6 @@
 ---
 slug: recruitment-platform-modernisation
+enquiry_label: Recruitment platform
 title: Recruitment and consultant care platform modernisation
 order: 8
 seo_title: Recruitment Platform Modernisation Case Study | AVRIX

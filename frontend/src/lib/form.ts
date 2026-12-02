@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { enquiryValues } from './enquiry-topics';
 export const serviceSlugs = [
   'web-application-development',
   'web-development',
@@ -28,7 +29,12 @@ export const enquirySchema = z.object({
       z.literal(''),
     ])
     .optional(),
-  services: z.array(z.enum(serviceSlugs)).min(1),
+  services: z
+    .array(
+      z.string().refine((value) => enquiryValues.has(value), 'Choose a service or case study.'),
+    )
+    .min(1)
+    .max(30),
   budget: z.enum([
     'under-1k',
     '1k-3k',

@@ -7,6 +7,7 @@ import { currentAttribution } from '../../lib/utm';
 import { lead } from '../../lib/analytics';
 import { Button } from '../ui';
 import Turnstile from './Turnstile';
+import { caseStudyOptions, legacyOptions, serviceOptions } from '../../lib/enquiry-topics';
 export default function EnquiryForm({
   service,
   preferredContact = 'email',
@@ -27,6 +28,8 @@ export default function EnquiryForm({
     register,
     handleSubmit,
     setError,
+    setValue,
+    watch,
     formState: { errors, isSubmitting },
   } = useForm<EnquiryInput>({
     resolver: async (values, context, options) => {
@@ -43,6 +46,8 @@ export default function EnquiryForm({
       marketing_opt_in: false,
     },
   });
+  const selectedService = watch('services')?.[0] || '';
+  const legacySelection = legacyOptions.find((option) => option.value === selectedService);
   const submit = handleSubmit(async (values) => {
     setFailed(false);
     if (!token) {
@@ -118,7 +123,51 @@ export default function EnquiryForm({
               className={`field ${['textarea', 'multiselect-chips', 'checkbox', 'radio'].includes(f.type) ? 'full' : ''}`}
               key={name}
             >
-              {f.type === 'checkbox' ? (
+              {name === 'services' ? (
+                <>
+                  <label htmlFor={shared.id}>{f.label} *</label>
+                  <select
+                    id={shared.id}
+                    name="services"
+                    value={selectedService}
+                    aria-invalid={!!error}
+                    aria-describedby={error ? `${name}-error` : undefined}
+                    onChange={(event) =>
+                      setValue('services', event.target.value ? [event.target.value] : [], {
+                        shouldValidate: true,
+                        shouldDirty: true,
+                      })
+                    }
+                  >
+                    <option value="">{ui.choose}</option>
+                    <optgroup label={ui.services}>
+                      {serviceOptions.map((option) => (
+                        <option key={option.value} value={option.value}>
+                          {option.label}
+                        </option>
+                      ))}
+                    </optgroup>
+                    <optgroup label={ui.caseStudies}>
+                      {caseStudyOptions.map((option) => (
+                        <option key={option.value} value={option.value}>
+                          {option.label}
+                        </option>
+                      ))}
+                    </optgroup>
+                    {legacySelection &&
+                      !serviceOptions.some((option) => option.value === selectedService) &&
+                      selectedService !== 'not-sure' && (
+                        <option value={legacySelection.value}>{legacySelection.label}</option>
+                      )}
+                    {selectedService === 'security-products' && (
+                      <option value="security-products">{ui.solution}</option>
+                    )}
+                    <option value="not-sure">
+                      {legacyOptions.find((option) => option.value === 'not-sure')!.label}
+                    </option>
+                  </select>
+                </>
+              ) : f.type === 'checkbox' ? (
                 <label className="check">
                   <input type="checkbox" {...shared} />
                   <span>{f.label}</span>

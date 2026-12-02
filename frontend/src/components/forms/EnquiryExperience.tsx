@@ -3,6 +3,7 @@ import type { MouseEvent, ReactNode } from 'react';
 import { useLocation } from 'react-router-dom';
 import { content, page, services, site, solutions, ui } from '../../content';
 import { announceClosed, announceOpen, closeWhenOtherOpens } from '../../lib/overlay';
+import { pageTopic } from '../../lib/enquiry-topics';
 const EnquiryForm = lazy(() => import('./EnquiryForm'));
 
 /** Map a service page to the matching "What can we help with?" option on the enquiry form. */
@@ -83,13 +84,15 @@ export default function EnquiryExperience({ children }: { children: ReactNode })
     opener.current = trigger;
     const [, section, candidate] = pathname.match(/^\/(services|solutions)\/([^/]+)\/?$/) || [];
     const match = services.find((item) => item.slug === candidate);
-    const service = topic
-      ? topic
-      : section === 'solutions' && solutions.some((item) => item.slug === candidate)
-        ? 'security-products'
-        : match
-          ? enquiryTopic(match.slug, match.pillar)
-          : pillarTopic(pathname);
+    const service =
+      pageTopic(pathname) ||
+      (topic
+        ? topic
+        : section === 'solutions' && solutions.some((item) => item.slug === candidate)
+          ? 'security-products'
+          : match
+            ? enquiryTopic(match.slug, match.pillar)
+            : pillarTopic(pathname));
     setRequest({ service, call });
   }
   function intercept(event: MouseEvent<HTMLDivElement>) {
