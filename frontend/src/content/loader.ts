@@ -165,6 +165,9 @@ export function loadContent(): Content {
   const media = (p: string) => path.join(root, 'assets', p.replace(/^\/media\//, ''));
   for (const c of data.caseStudies) {
     if (c.art && !fs.existsSync(media(c.art))) throw new Error(`Missing art ${c.art}`);
+    if (c.video)
+      for (const f of [c.video.src, c.video.src_mobile, c.video.poster])
+        if (f && !fs.existsSync(media(f))) throw new Error(`Missing video file ${f}`);
     for (const w of c.workflow || [])
       if (!fs.existsSync(path.join(root, `assets/icons/${w.icon}.svg`)))
         throw new Error(`Missing icon ${w.icon}`);

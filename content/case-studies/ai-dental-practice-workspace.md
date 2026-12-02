@@ -4,6 +4,15 @@ enquiry_label: AI dental practice platform
 title: AI dental practice platform, from first call to signed note
 h1: From missed calls to signed notes in one *dental practice platform*
 art: /media/art/hero-dental.svg
+video:
+  eyebrow: See it in action
+  title: The AVRIX Dental Solution in *90 seconds*
+  text: A short tour of the platform, from the first patient call to a signed clinical note.
+  src: /media/video/dental-trailer-1080.mp4
+  src_mobile: /media/video/dental-trailer-720.mp4
+  poster: /media/video/dental-trailer-poster.webp
+  duration: PT1M33S
+  upload_date: '2026-12-02'
 order: 4
 seo_title: AI Dental Practice Platform Case Study | AVRIX
 seo_description: How AVRIX built an AI receptionist, digital intake, reminders, an AI clinical scribe and periodontal charting into one platform for dental practices.

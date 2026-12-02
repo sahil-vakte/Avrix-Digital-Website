@@ -1,5 +1,7 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { caseStudies, page, ui } from '../content';
+import type { CaseStudy } from '../content/schemas';
+import { track } from '../lib/analytics';
 import type { RouteRecord } from '../content/routes';
 import {
   PageHero,
@@ -20,6 +22,103 @@ const pillarIcon: Record<string, string> = {
   'cyber-security': 'shield-network',
   'professional-services': 'team',
 };
+/** Full-width product video: plays muted when scrolled into view, pauses when scrolled away. */
+function CaseVideo({ c }: { c: CaseStudy }) {
+  const v = c.video!;
+  const ref = useRef<HTMLVideoElement>(null);
+  const userPaused = useRef(false);
+  const [muted, setMuted] = useState(true);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === 'undefined') return;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const warm = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) {
+          el.preload = 'metadata';
+          warm.disconnect();
+        }
+      },
+      { rootMargin: '200px 0px' },
+    );
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.intersectionRatio >= 0.5) {
+          if (!reduce && !userPaused.current && el.paused && !el.ended)
+            el.play().then(
+              () => track('case_video_autoplay', { slug: c.slug }),
+              () => undefined,
+            );
+        } else if (e.intersectionRatio < 0.2 && !el.paused) {
+          el.pause();
+        }
+      },
+      { threshold: [0, 0.2, 0.5] },
+    );
+    const onPause = () => {
+      // A pause while the video is still on screen came from the viewer, so don't restart it.
+      const r = el.getBoundingClientRect();
+      if (r.top < innerHeight * 0.7 && r.bottom > innerHeight * 0.3) userPaused.current = true;
+    };
+    const onPlay = () => (userPaused.current = false);
+    el.addEventListener('pause', onPause);
+    el.addEventListener('play', onPlay);
+    warm.observe(el);
+    io.observe(el);
+    return () => {
+      warm.disconnect();
+      io.disconnect();
+      el.removeEventListener('pause', onPause);
+      el.removeEventListener('play', onPlay);
+    };
+  }, [c.slug]);
+  function toggleSound() {
+    const el = ref.current!;
+    el.muted = !el.muted;
+    setMuted(el.muted);
+    if (!el.muted) {
+      if (el.paused) void el.play();
+      track('case_video_sound_on', { slug: c.slug });
+    }
+  }
+  return (
+    <section className="case-video" aria-labelledby="case-video-title">
+      <div className="container case-video-head">
+        <p className="eyebrow">{v.eyebrow}</p>
+        <h2 id="case-video-title">
+          <Em text={v.title} />
+        </h2>
+        <p>{v.text}</p>
+      </div>
+      <div className="case-video-frame">
+        <video
+          ref={ref}
+          muted
+          playsInline
+          controls
+          preload="none"
+          poster={v.poster}
+          width="1920"
+          height="1080"
+          aria-label={v.title.replace(/\*/g, '')}
+        >
+          {v.src_mobile && <source src={v.src} media="(min-width: 900px)" type="video/mp4" />}
+          <source src={v.src_mobile || v.src} type="video/mp4" />
+        </video>
+        <button
+          type="button"
+          className="case-video-sound"
+          onClick={toggleSound}
+          aria-pressed={!muted}
+        >
+          <span aria-hidden="true">{muted ? '🔇' : '🔊'}</span>
+          {muted ? ui.videoSoundOn : ui.videoSoundOff}
+        </button>
+      </div>
+    </section>
+  );
+}
+
 const industry = (slug: string) => content.industries.find((i) => i.slug === slug);
 const sectorIndustry: Record<string, ReturnType<typeof industry>> = {
   healthcare: industry('healthcare'),
@@ -158,6 +257,7 @@ export default function CaseStudies({ route }: { route: RouteRecord }) {
           </div>
         </div>
       </section>
+      {c.video && <CaseVideo c={c} />}
       <section className="section light">
         <div className="container case-layout">
           <article className="case-story">

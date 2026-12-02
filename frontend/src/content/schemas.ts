@@ -213,6 +213,18 @@ export const caseStudySchema = z.object({
   enquiry_label: text.max(60).optional(),
   h1: text.optional(),
   art: text.optional(),
+  video: z
+    .object({
+      eyebrow: text,
+      title: text,
+      text: text,
+      src: text,
+      src_mobile: text.optional(),
+      poster: text,
+      duration: text.regex(/^PT(\d+M)?\d+S$/),
+      upload_date: date,
+    })
+    .optional(),
   order: z.number().int(),
   summary: text.max(220),
   industry: text,
