@@ -194,5 +194,7 @@
   "newsletterPoints": "Threats worth knowing about|UK and EU rule changes|Quick wins for your team",
   "newsletterClosedNote": "Sign-ups open shortly. Until then, email us and we will add you to the list.",
   "stickyOpen": "Open the consultation menu",
-  "stickyClose": "Close the consultation menu"
+  "stickyClose": "Close the consultation menu",
+  "videoSoundOn": "Turn sound on",
+  "videoSoundOff": "Mute"
 }

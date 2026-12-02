@@ -114,6 +114,17 @@ export function jsonLd(route: RouteRecord) {
       publisher: provider,
       mainEntityOfPage: base + caseStudyHref(c.slug),
     });
+    if (c.video)
+      graph.push({
+        '@type': 'VideoObject',
+        name: c.video.title.replace(/\*/g, ''),
+        description: c.video.text,
+        thumbnailUrl: base + c.video.poster,
+        contentUrl: base + c.video.src,
+        uploadDate: c.video.upload_date,
+        duration: c.video.duration,
+        publisher: provider,
+      });
   }
   if (faqs.length)
     graph.push({
