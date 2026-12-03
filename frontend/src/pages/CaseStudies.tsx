@@ -90,30 +90,32 @@ function CaseVideo({ c }: { c: CaseStudy }) {
         </h2>
         <p>{v.text}</p>
       </div>
-      <div className="case-video-frame">
-        <video
-          ref={ref}
-          muted
-          playsInline
-          controls
-          preload="none"
-          poster={v.poster}
-          width="1920"
-          height="1080"
-          aria-label={v.title.replace(/\*/g, '')}
-        >
-          {v.src_mobile && <source src={v.src} media="(min-width: 900px)" type="video/mp4" />}
-          <source src={v.src_mobile || v.src} type="video/mp4" />
-        </video>
-        <button
-          type="button"
-          className="case-video-sound"
-          onClick={toggleSound}
-          aria-pressed={!muted}
-        >
-          <span aria-hidden="true">{muted ? '🔇' : '🔊'}</span>
-          {muted ? ui.videoSoundOn : ui.videoSoundOff}
-        </button>
+      <div className="container">
+        <div className="case-video-frame">
+          <video
+            ref={ref}
+            muted
+            playsInline
+            controls
+            preload="none"
+            poster={v.poster}
+            width="1920"
+            height="1080"
+            aria-label={v.title.replace(/\*/g, '')}
+          >
+            {v.src_mobile && <source src={v.src} media="(min-width: 900px)" type="video/mp4" />}
+            <source src={v.src_mobile || v.src} type="video/mp4" />
+          </video>
+          <button
+            type="button"
+            className="case-video-sound"
+            onClick={toggleSound}
+            aria-pressed={!muted}
+          >
+            <span aria-hidden="true">{muted ? '🔇' : '🔊'}</span>
+            {muted ? ui.videoSoundOn : ui.videoSoundOff}
+          </button>
+        </div>
       </div>
     </section>
   );
