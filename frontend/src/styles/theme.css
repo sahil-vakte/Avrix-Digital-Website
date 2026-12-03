@@ -1762,7 +1762,7 @@ button:focus-visible {
 
 /* ---------- Full-width case study video ---------- */
 .case-video {
-  padding: clamp(48px, 6vw, 80px) 0 0;
+  padding: clamp(48px, 6vw, 80px) 0 clamp(8px, 2vw, 24px);
   background: linear-gradient(180deg, #fff 0%, #f6f5ff 100%);
 }
 .case-video-head {
@@ -1783,14 +1783,17 @@ button:focus-visible {
 }
 .case-video-frame {
   position: relative;
+  overflow: hidden;
   width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 24px;
   background: #04191a;
+  box-shadow: 0 40px 80px -40px rgba(10, 20, 80, 0.45);
 }
 .case-video-frame video {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 100vh;
   aspect-ratio: 16 / 9;
   object-fit: contain;
   background: #04191a;
@@ -1817,6 +1820,18 @@ button:focus-visible {
 }
 .case-video-sound:hover {
   background: rgba(23, 48, 224, 0.85);
+}
+@media (max-width: 640px) {
+  .case-video-frame {
+    border-radius: 16px;
+  }
+  .case-video-sound {
+    top: 8px;
+    right: 8px;
+    min-height: 36px;
+    padding: 6px 12px;
+    font-size: 0.78rem;
+  }
 }
 .case-video-sound:focus-visible {
   outline: 3px solid #fff;
