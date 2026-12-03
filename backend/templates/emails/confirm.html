@@ -1,1 +1,28 @@
-<!doctype html><html lang="en-GB"><body style="margin:0;background:#f2f1ec;font-family:Arial,sans-serif;color:#0b0d13"><div style="max-width:640px;margin:32px auto;background:white;padding:40px"><p style="background:#07080c;color:#d4ff3a;padding:20px;font-weight:bold">AVRIX DIGITAL</p><h1>Confirm your subscription</h1><p>Please confirm that you would like to receive the AVRIX Digital newsletter. This link expires after 48 hours.</p><p><a href="{{ confirm_url }}">Confirm subscription</a></p><p>If you did not request this, ignore this email.</p><p><a href="{{ unsubscribe_url }}">Unsubscribe</a></p></div></body></html>
+{% extends "emails/base.html" %}
+{% block subject %}Confirm your AVRIX Digital newsletter subscription{% endblock %}
+{% block preheader %}One click to confirm. Then expect one useful email a month, nothing more.{% endblock %}
+{% block eyebrow %}The AVRIX briefing{% endblock %}
+{% block title %}One click to confirm your subscription{% endblock %}
+{% block hero_text %}<p class="font" style="margin:12px 0 0 0;font-family:Montserrat,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:24px;color:#D7DBF5;">Thanks for signing up{% if subscriber.name %}, {{ subscriber.name }}{% endif %}. Confirm your email address and you are on the list.</p>{% endblock %}
+{% block content %}
+<p style="margin:0 0 18px 0;">Please confirm that you would like to receive the AVRIX Digital newsletter. This link expires in 48 hours.</p>
+{% include "emails/_button.html" with href=confirm_url label="Confirm my subscription" %}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F5F4FF;border:1px solid #E6E3FB;border-radius:12px;">
+  <tr>
+    <td style="padding:20px 22px;">
+      <p class="font" style="margin:0 0 10px 0;font-family:Montserrat,'Segoe UI',Arial,sans-serif;font-size:13px;line-height:18px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#6308E2;">What you will get, once a month</p>
+      {% for point in points %}
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:8px;">
+        <tr>
+          <td valign="top" width="22" style="padding-top:7px;"><div style="width:10px;height:10px;border-radius:2px;background-color:#00E5FF;font-size:0;line-height:0;">&nbsp;</div></td>
+          <td class="font" style="font-family:Montserrat,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:24px;color:#2B3155;">{{ point }}</td>
+        </tr>
+      </table>
+      {% endfor %}
+    </td>
+  </tr>
+</table>
+<p style="margin:22px 0 8px 0;font-size:13px;line-height:21px;color:#6B7194;">Button not working? Copy this link into your browser:<br><a href="{{ confirm_url }}" style="color:#1730E0;word-break:break-all;">{{ confirm_url }}</a></p>
+<p style="margin:0 0 8px 0;font-size:13px;line-height:21px;color:#6B7194;">If you did not sign up, you can ignore this email and you will not hear from us.</p>
+{% endblock %}
+{% block footer_note %}You are receiving this because this address was entered in the newsletter form on avrixdigital.com. <a href="{{ unsubscribe_url }}" style="color:#C9CDE6;">Unsubscribe</a>.<br><br>{% endblock %}

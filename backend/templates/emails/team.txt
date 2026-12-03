@@ -1,4 +1,12 @@
-New enquiry
-{% for label,value in details %}{{ label }}: {{ value }}
-{% endfor %}
+New website enquiry: {{ enquiry.full_name }}{% if enquiry.company %} ({{ enquiry.company }}){% endif %}
+
+Message:
+{{ enquiry.message }}
+{% for group, rows in detail_groups %}
+{{ group }}
+{% for label, value in rows %}- {{ label }}: {{ value }}
+{% endfor %}{% endfor %}
+Reply: {{ enquiry.email }}
 Open in admin: {{ admin_url }}
+
+Internal notification. Contains personal data: do not forward outside AVRIX.

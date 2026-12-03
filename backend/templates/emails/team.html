@@ -1,1 +1,36 @@
-<!doctype html><html lang="en-GB"><body style="margin:0;background:#f2f1ec;font-family:Arial,sans-serif;color:#0b0d13"><div style="max-width:640px;margin:32px auto;background:white;padding:40px"><p style="background:#07080c;color:#d4ff3a;padding:20px;font-weight:bold">AVRIX DIGITAL</p><h1>New enquiry</h1><table>{% for label,value in details %}<tr><th align="left">{{ label }}</th><td>{{ value }}</td></tr>{% endfor %}</table><p><a href="{{ admin_url }}">Open in admin</a></p></div></body></html>
+{% extends "emails/base.html" %}
+{% block subject %}New enquiry from {{ enquiry.full_name }}{% endblock %}
+{% block preheader %}{{ enquiry.full_name }}{% if enquiry.company %} at {{ enquiry.company }}{% endif %}: {{ services_label|default:"new website enquiry" }}{% endblock %}
+{% block kicker %}Internal<br>notification{% endblock %}
+{% block eyebrow %}New website enquiry{% endblock %}
+{% block title %}{{ enquiry.full_name }}{% if enquiry.company %}<br><span style="color:#00E5FF;">{{ enquiry.company }}</span>{% endif %}{% endblock %}
+{% block hero_text %}<p class="font" style="margin:12px 0 0 0;font-family:Montserrat,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:24px;color:#D7DBF5;">{{ services_label|default:"General enquiry" }}{% if budget_label %} &middot; Budget {{ budget_label }}{% endif %}{% if timeline_label %} &middot; {{ timeline_label }}{% endif %}</p>{% endblock %}
+{% block content %}
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 24px 0;">
+  <tr>
+    <td style="padding-right:10px;">{% include "emails/_button.html" with href=reply_url label="Reply to "|add:first_name margin="0" %}</td>
+    <td>{% include "emails/_button.html" with href=admin_url label="Open in admin" bg="#001C57" margin="0" %}</td>
+  </tr>
+</table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F5F4FF;border-radius:12px;border-left:4px solid #6308E2;margin-bottom:24px;">
+  <tr>
+    <td class="font" style="padding:18px 22px;font-family:Montserrat,'Segoe UI',Arial,sans-serif;">
+      <p style="margin:0 0 6px 0;font-size:13px;line-height:18px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#6308E2;">Message</p>
+      <p style="margin:0;font-size:14px;line-height:22px;color:#2B3155;">{{ enquiry.message|linebreaksbr }}</p>
+    </td>
+  </tr>
+</table>
+{% for group, rows in detail_groups %}
+<p class="font" style="margin:0 0 8px 0;font-family:Montserrat,'Segoe UI',Arial,sans-serif;font-size:13px;line-height:18px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#6308E2;">{{ group }}</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #E3E6F3;border-radius:12px;margin-bottom:20px;">
+  {% for label, value in rows %}
+  <tr>
+    <td valign="top" width="38%" class="font" style="padding:10px 14px;{% if not forloop.first %}border-top:1px solid #EEF0F8;{% endif %}font-family:Montserrat,'Segoe UI',Arial,sans-serif;font-size:13px;line-height:20px;color:#6B7194;font-weight:700;">{{ label }}</td>
+    <td valign="top" class="font" style="padding:10px 14px;{% if not forloop.first %}border-top:1px solid #EEF0F8;{% endif %}font-family:Montserrat,'Segoe UI',Arial,sans-serif;font-size:14px;line-height:20px;color:#001C57;word-break:break-word;">{{ value }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endfor %}
+{% endblock %}
+{% block signoff %}<p style="margin:0;font-size:13px;line-height:20px;color:#6B7194;">Replying to this email goes straight to {{ enquiry.email }}. Please reply within one working day.</p>{% endblock %}
+{% block footer_note %}Internal notification from the avrixdigital.com enquiry form. Contains personal data: do not forward outside AVRIX.<br><br>{% endblock %}
