@@ -1,11 +1,22 @@
+AVRIX DIGITAL | Enquiry received
+
 Hello {{ enquiry.full_name }},
 
-Thanks for getting in touch. We have received your enquiry and will reply within one working day.
+Thank you for contacting AVRIX Digital. We have your enquiry, and a specialist will reply within one working day with initial thoughts and a clear next step.
 
+What happens next:
+{% for step in steps %}{{ forloop.counter }}. {{ step.0 }}: {{ step.1 }}
+{% endfor %}
 Book a free 30-minute call: {{ booking_url }}
 
-Your message:
+Your enquiry{% if services_label %} ({{ services_label }}){% endif %}:
 {{ enquiry.message }}
 
-AVRIX Digital
-info@avrixdigital.com
+Need to add something? Reply to this email.
+
+Kind regards,
+The AVRIX Digital team
+avrixdigital.com | info@avrixdigital.com
+
+AVRIX LTD, trading as AVRIX DIGITAL. Registered in England and Wales, company number 16853300.
+Registered office: 29 Fairfield Road, Oadby, Leicester, England, LE2 4NF.

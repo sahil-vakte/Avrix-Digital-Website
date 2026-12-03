@@ -1,5 +1,22 @@
-Confirm your AVRIX Digital newsletter subscription within 48 hours:
+AVRIX DIGITAL | The AVRIX briefing
+
+Confirm your subscription
+{% if subscriber.name %}
+Thanks for signing up, {{ subscriber.name }}.{% endif %}
+
+Please confirm that you would like to receive the AVRIX Digital newsletter. This link expires in 48 hours:
 {{ confirm_url }}
 
-If you did not request this, ignore this email.
+What you will get, once a month:
+{% for point in points %}- {{ point }}
+{% endfor %}
+If you did not sign up, ignore this email and you will not hear from us.
+
+Kind regards,
+The AVRIX Digital team
+avrixdigital.com | info@avrixdigital.com
+
 Unsubscribe: {{ unsubscribe_url }}
+
+AVRIX LTD, trading as AVRIX DIGITAL. Registered in England and Wales, company number 16853300.
+Registered office: 29 Fairfield Road, Oadby, Leicester, England, LE2 4NF.

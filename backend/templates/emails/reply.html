@@ -1,1 +1,37 @@
-<!doctype html><html lang="en-GB"><body style="margin:0;background:#f2f1ec;font-family:Arial,sans-serif;color:#0b0d13"><div style="max-width:640px;margin:32px auto;background:white;padding:40px"><p style="background:#07080c;color:#d4ff3a;padding:20px;font-weight:bold">AVRIX DIGITAL</p><h1>Thanks for getting in touch.</h1><p>Hello {{ enquiry.full_name }},</p><p>We have received your enquiry and will reply within one working day.</p><p>A real person will review your message and come back with initial thoughts and a clear next step.</p><p><a href="{{ booking_url }}">Book a free 30-minute call</a></p><h2>Your message</h2><p>{{ enquiry.message|linebreaksbr }}</p><p>AVRIX Digital · <a href="mailto:info@avrixdigital.com">info@avrixdigital.com</a></p></div></body></html>
+{% extends "emails/base.html" %}
+{% block subject %}Thanks for getting in touch with AVRIX Digital{% endblock %}
+{% block preheader %}We have your enquiry. A specialist will reply within one working day.{% endblock %}
+{% block eyebrow %}Enquiry received{% endblock %}
+{% block title %}Thanks, {{ first_name }}. We have your enquiry.{% endblock %}
+{% block hero_text %}<p class="font" style="margin:12px 0 0 0;font-family:Montserrat,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:24px;color:#D7DBF5;">A specialist will read it and reply within one working day.</p>{% endblock %}
+{% block content %}
+<p style="margin:0 0 20px 0;">Hello {{ enquiry.full_name }},</p>
+<p style="margin:0 0 24px 0;">Thank you for contacting AVRIX Digital. A real person, not a bot, will review your message and come back to you with initial thoughts and a clear next step.</p>
+<p class="font" style="margin:0 0 12px 0;font-family:Montserrat,'Segoe UI',Arial,sans-serif;font-size:13px;line-height:18px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#6308E2;">What happens next</p>
+{% for step in steps %}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:10px;border:1px solid #E3E6F3;border-radius:12px;">
+  <tr>
+    <td valign="top" width="54" style="padding:16px 0 16px 16px;">
+      <div class="font" style="width:36px;height:36px;line-height:36px;border-radius:9px;background-color:#1730E0;background-image:linear-gradient(135deg,#00E5FF 0%,#1730E0 55%,#6308E2 100%);text-align:center;font-family:Montserrat,'Segoe UI',Arial,sans-serif;font-size:15px;font-weight:800;color:#FFFFFF;">{{ forloop.counter }}</div>
+    </td>
+    <td valign="top" class="font" style="padding:14px 18px 14px 4px;font-family:Montserrat,'Segoe UI',Arial,sans-serif;">
+      <p style="margin:0;font-size:15px;line-height:22px;font-weight:800;color:#001C57;">{{ step.0 }}</p>
+      <p style="margin:2px 0 0 0;font-size:14px;line-height:21px;color:#5A6086;">{{ step.1 }}</p>
+    </td>
+  </tr>
+</table>
+{% endfor %}
+<div style="height:14px;line-height:14px;font-size:0;">&nbsp;</div>
+{% include "emails/_button.html" with href=booking_url label="Book a free 30-minute call" margin="0 0 28px 0" %}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F5F4FF;border-radius:12px;border-left:4px solid #6308E2;">
+  <tr>
+    <td class="font" style="padding:18px 22px;font-family:Montserrat,'Segoe UI',Arial,sans-serif;">
+      <p style="margin:0 0 6px 0;font-size:13px;line-height:18px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#6308E2;">Your enquiry</p>
+      {% if services_label %}<p style="margin:0 0 8px 0;font-size:14px;line-height:21px;color:#001C57;"><strong>Topics:</strong> {{ services_label }}</p>{% endif %}
+      <p style="margin:0;font-size:14px;line-height:22px;color:#2B3155;">{{ enquiry.message|linebreaksbr }}</p>
+    </td>
+  </tr>
+</table>
+<p style="margin:22px 0 8px 0;font-size:14px;line-height:22px;color:#5A6086;">Need to add something? Simply reply to this email. While you wait, see how we have helped other organisations in our <a href="{{ site_url }}/case-studies/" style="color:#1730E0;font-weight:700;">case studies</a>.</p>
+{% endblock %}
+{% block footer_note %}You are receiving this because you sent an enquiry through avrixdigital.com.<br><br>{% endblock %}
