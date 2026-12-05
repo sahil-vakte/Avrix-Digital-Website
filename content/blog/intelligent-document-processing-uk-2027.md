@@ -6,8 +6,8 @@ seo_description: "How document AI reads invoices, forms, contracts and records i
 excerpt: "How document AI extracts data from invoices, forms and records, where it saves the most time, and how to keep accuracy and compliance under control."
 category: ai
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-28
+updated: 2026-09-28
 cover: { src: /media/covers/blog/intelligent-document-processing-uk-2027.svg, alt: "Glass document with a scan line, the AVRIX cover for the document AI guide" }
 related_offerings: [ai-solutions/generative-ai-development, digital-transformation/process-automation]
 faqs:

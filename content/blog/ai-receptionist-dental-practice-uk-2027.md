@@ -6,8 +6,8 @@ seo_description: "How an AI receptionist works for a UK dental practice in 2027:
 excerpt: "How AI receptionists answer and book calls for UK dental practices, how they handle NHS and private patients and emergencies, and what to check on cost and GDPR."
 category: ai
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-23
+updated: 2026-09-23
 cover: { src: /media/covers/blog/ai-receptionist-dental-practice-uk-2027.svg, alt: "Glass microphone and sound wave, the AVRIX cover for the dental AI receptionist guide" }
 related_offerings: [ai-solutions/ai-voice-agents, ai-solutions/industry-ai]
 related_case_study: ai-voice-receptionist-platform

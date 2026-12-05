@@ -6,8 +6,8 @@ seo_description: "What field service management software should do in 2027: sche
 excerpt: "The features UK field service businesses need in 2027, from scheduling and mobile job sheets to invoicing and AI, and when a custom CRM makes sense."
 category: transformation
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-18
+updated: 2026-09-18
 cover: { src: /media/covers/blog/field-service-management-software-2027.svg, alt: "Glass squares joined in a network around a hub, the AVRIX cover for the field service software guide" }
 related_offerings: [digital-transformation/custom-software-development, digital-transformation/web-mobile-app-development]
 related_case_study: field-services-crm

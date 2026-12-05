@@ -6,8 +6,8 @@ seo_description: "When spreadsheets stop working for your business, the risks of
 excerpt: "The signs your spreadsheets have outgrown the business, the real risks of running operations in Excel, and how to move to a proper system without disruption."
 category: transformation
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-11
+updated: 2026-11-11
 cover: { src: /media/covers/blog/replace-spreadsheets-with-software-2027.svg, alt: "Glass cubes in a row, the AVRIX cover for the spreadsheets to software guide" }
 related_offerings: [digital-transformation/custom-software-development, digital-transformation/process-automation]
 related_case_study: warehouse-inventory-platform

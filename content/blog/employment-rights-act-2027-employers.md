@@ -6,8 +6,8 @@ seo_description: "The Employment Rights Act changes arriving in 2027, including 
 excerpt: "The Employment Rights Act changes due in 2027, including unfair dismissal after six months, and how tech employers can adapt hiring and resourcing."
 category: talent
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-10-30
+updated: 2026-10-30
 cover: { src: /media/covers/blog/employment-rights-act-2027-employers.svg, alt: "Glass document with a scan line, the AVRIX cover for the Employment Rights Act 2027 guide" }
 related_offerings: [professional-services/talent-acquisition, professional-services/staff-augmentation]
 faqs:

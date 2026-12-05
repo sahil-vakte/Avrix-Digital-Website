@@ -6,8 +6,8 @@ seo_description: "How AI marketing automation works in 2027, what the Model Cont
 excerpt: "How AI marketing automation works in 2027, what MCP adds by connecting assistants to your CRM and campaigns, and the guardrails that keep it safe."
 category: ai
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-24
+updated: 2026-11-24
 cover: { src: /media/covers/blog/ai-marketing-automation-mcp-2027.svg, alt: "Glass squares joined in a network around a hub, the AVRIX cover for the AI marketing automation guide" }
 related_offerings: [ai-solutions/ai-agents-automation, digital-transformation/data-integration-apis]
 related_case_study: ai-marketing-automation-mcp

@@ -6,8 +6,8 @@ seo_description: "What AI voice agents can do for UK businesses in 2027, where t
 excerpt: "What AI voice agents can and can't do in 2027, the best first use cases, how they connect to your systems and how to roll one out safely."
 category: ai
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-10-28
+updated: 2026-10-28
 cover: { src: /media/covers/blog/ai-voice-agents-business-uk-2027.svg, alt: "Interlocking glass rings and a waveform, the AVRIX cover for the AI voice agents guide" }
 related_offerings: [ai-solutions/ai-voice-agents, ai-solutions/ai-agents-automation]
 related_case_study: ai-voice-receptionist-platform

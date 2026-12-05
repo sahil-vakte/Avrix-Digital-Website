@@ -6,8 +6,8 @@ seo_description: "Practical computer vision use cases for UK businesses in 2027,
 excerpt: "Where computer vision delivers real value in 2027, how on-device processing protects privacy, and what it takes to build a reliable vision application."
 category: ai
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-10
+updated: 2026-11-10
 cover: { src: /media/covers/blog/computer-vision-for-business-2027.svg, alt: "Interlocking glass rings and a waveform, the AVRIX cover for the computer vision guide" }
 related_offerings: [ai-solutions/computer-vision, ai-solutions/industry-ai]
 related_case_study: computer-vision-exercise-coach

@@ -6,8 +6,8 @@ seo_description: "How to hire AI engineers in the UK in 2027: the roles you actu
 excerpt: "The AI roles businesses actually need, the skills to test for, pay pressures in a tight market, and when to augment or partner instead of hiring."
 category: talent
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-15
+updated: 2026-09-15
 cover: { src: /media/covers/blog/hire-ai-engineers-uk-2027.svg, alt: "Glass profile cards with a check mark, the AVRIX cover for the hiring AI engineers guide" }
 related_offerings: [professional-services/talent-acquisition, professional-services/staff-augmentation, ai-solutions/generative-ai-development]
 faqs:

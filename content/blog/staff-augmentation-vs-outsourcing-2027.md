@@ -6,8 +6,8 @@ seo_description: "Staff augmentation or project outsourcing? A clear 2027 compar
 excerpt: "A clear comparison of staff augmentation and project outsourcing on control, cost, speed, risk and IR35, and how to pick the right model for each project."
 category: talent
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-10-01
+updated: 2026-10-01
 cover: { src: /media/covers/blog/staff-augmentation-vs-outsourcing-2027.svg, alt: "Glass profile cards with a check mark, the AVRIX cover for the staff augmentation vs outsourcing guide" }
 related_offerings: [professional-services/staff-augmentation, professional-services/dedicated-delivery-teams]
 faqs:

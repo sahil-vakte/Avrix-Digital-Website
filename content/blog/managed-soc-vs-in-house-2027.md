@@ -6,8 +6,8 @@ seo_description: "Should you build an in-house security operations centre or use
 excerpt: "Comparing an in-house security team with a managed SOC or MDR service on cost, 24/7 coverage, skills and risk, and when a hybrid model works best."
 category: guides
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-10-27
+updated: 2026-10-27
 cover: { src: /media/covers/blog/managed-soc-vs-in-house-2027.svg, alt: "Interlocking glass rings and a waveform, the AVRIX cover for the managed SOC guide" }
 related_service: managed-detection-response
 related_offerings: [cyber-security/watch-and-detect]

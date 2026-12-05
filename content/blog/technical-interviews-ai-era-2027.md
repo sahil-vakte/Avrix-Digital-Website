@@ -6,8 +6,8 @@ seo_description: "How to interview developers in 2027 when AI writes code: pract
 excerpt: "How to assess developers when AI can write code: practical tasks, testing judgement and responsible AI use, and keeping the process fair and efficient."
 category: talent
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-20
+updated: 2026-11-20
 cover: { src: /media/covers/blog/technical-interviews-ai-era-2027.svg, alt: "Glass profile cards with a check mark, the AVRIX cover for the developer interviews guide" }
 related_offerings: [professional-services/talent-acquisition, professional-services/staff-augmentation]
 faqs:

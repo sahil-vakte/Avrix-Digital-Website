@@ -6,8 +6,8 @@ seo_description: "How clinics can modernise their electronic medical record in 2
 excerpt: "How clinics can add modern workflows, patient portals, integrations and AI on top of their existing EMR, avoiding the cost and risk of a full replacement."
 category: transformation
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-10-22
+updated: 2026-10-22
 cover: { src: /media/covers/blog/emr-modernisation-without-replacement-2027.svg, alt: "Stacked glass layers, the AVRIX cover for the EMR modernisation guide" }
 related_offerings: [digital-transformation/data-integration-apis, ai-solutions/industry-ai]
 related_case_study: healthcare-emr-platform

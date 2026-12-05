@@ -6,8 +6,8 @@ seo_description: "A practical 2027 digital transformation roadmap for UK SMEs: w
 excerpt: "A practical roadmap for UK SMEs: find the processes that cost most, fix the foundations, add automation and AI, and measure results in 2027."
 category: transformation
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-10-15
+updated: 2026-10-15
 cover: { src: /media/covers/blog/digital-transformation-strategy-sme-2027.svg, alt: "Glass panels rising in steps, the AVRIX cover for the SME digital transformation roadmap" }
 related_offerings: [digital-transformation/process-automation, digital-transformation/custom-software-development, ai-solutions/ai-strategy-consulting]
 faqs:

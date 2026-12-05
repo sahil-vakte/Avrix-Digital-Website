@@ -6,8 +6,8 @@ seo_description: "What IT staff augmentation costs in the UK in 2027: typical co
 excerpt: "Typical UK day rates for augmented IT specialists in 2027, what drives price, the hidden costs of permanent hiring, and how to compare suppliers fairly."
 category: talent
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-10-08
+updated: 2026-10-08
 cover: { src: /media/covers/blog/it-staff-augmentation-cost-uk-2027.svg, alt: "Glass squares rising to the upper right, the AVRIX cover for the IT staff augmentation cost guide" }
 related_offerings: [professional-services/staff-augmentation, professional-services/talent-acquisition]
 faqs:

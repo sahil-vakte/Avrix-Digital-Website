@@ -6,8 +6,8 @@ seo_description: "How UK organisations can hire cyber security professionals in 
 excerpt: "The UK cyber skills gap in 2027, which security roles to prioritise, how to assess candidates, and when managed services or augmentation fill the gap faster."
 category: talent
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-12-02
+updated: 2026-12-02
 cover: { src: /media/covers/blog/hire-cyber-security-professionals-uk-2027.svg, alt: "Glass profile cards with a check mark, the AVRIX cover for the hiring cyber professionals guide" }
 related_offerings: [professional-services/talent-acquisition, professional-services/staff-augmentation]
 related_service: vciso

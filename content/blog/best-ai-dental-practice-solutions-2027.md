@@ -6,8 +6,8 @@ seo_description: "What the best AI dental software does in 2027: AI receptionist
 excerpt: "What the best AI dental practice solutions do in 2027, how they fit with Dentally, EXACT or R4, what the UK rules say, and the questions to ask before you buy."
 category: ai
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-26
+updated: 2026-11-26
 cover: { src: /media/covers/blog/best-ai-dental-practice-solutions-2027.svg, alt: "Glass tooth with appointment, intake and chart cards, the AVRIX cover for the 2027 AI dental guide" }
 related_offerings: [ai-solutions/industry-ai, ai-solutions/ai-voice-agents]
 related_case_study: ai-dental-practice-workspace

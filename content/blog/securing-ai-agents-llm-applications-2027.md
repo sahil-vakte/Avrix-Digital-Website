@@ -6,8 +6,8 @@ seo_description: "How to secure AI agents and LLM applications in 2027: prompt i
 excerpt: "The main security risks of AI agents and LLM apps, including prompt injection, excessive agency and data leakage, and the controls and testing that reduce them."
 category: threats
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-02
+updated: 2026-11-02
 cover: { src: /media/covers/blog/securing-ai-agents-llm-applications-2027.svg, alt: "Glass padlock, the AVRIX cover for the AI agent security guide" }
 related_service: api-security-testing
 related_offerings: [ai-solutions/ai-governance-security, cyber-security/test-and-find]

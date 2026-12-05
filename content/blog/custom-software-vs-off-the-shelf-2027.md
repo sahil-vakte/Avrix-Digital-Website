@@ -6,8 +6,8 @@ seo_description: "Custom software or off-the-shelf? A clear 2027 framework for U
 excerpt: "A clear framework for choosing between custom and off-the-shelf software in 2027, comparing cost, fit, speed, ownership and risk, and when to combine both."
 category: transformation
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-17
+updated: 2026-09-17
 cover: { src: /media/covers/blog/custom-software-vs-off-the-shelf-2027.svg, alt: "Glass panels rising in steps, the AVRIX cover for the custom vs off-the-shelf software guide" }
 related_offerings: [digital-transformation/custom-software-development, digital-transformation/data-integration-apis]
 faqs:

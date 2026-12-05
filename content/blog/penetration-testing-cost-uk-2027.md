@@ -6,8 +6,8 @@ seo_description: "UK penetration testing costs in 2027: typical day rates, how s
 excerpt: "Typical UK penetration testing day rates, how scope drives price, what accreditations mean and how to compare quotes so you buy the right test in 2027."
 category: guides
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-10-12
+updated: 2026-10-12
 cover: { src: /media/covers/blog/penetration-testing-cost-uk-2027.svg, alt: "Glass padlock, the AVRIX cover for the penetration testing cost guide" }
 related_service: penetration-testing
 related_offerings: [cyber-security/test-and-find]

@@ -6,8 +6,8 @@ seo_description: "How deepfake voice, video and AI-written phishing are used to 
 excerpt: "How criminals use deepfake voices, video and AI-written emails to trick staff into paying or sharing access, and the controls that stop them in 2027."
 category: threats
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-18
+updated: 2026-11-18
 cover: { src: /media/covers/blog/deepfake-ai-phishing-protection-2027.svg, alt: "Glass microphone and sound wave, the AVRIX cover for the deepfake and AI phishing guide" }
 related_service: security-awareness-training
 related_offerings: [cyber-security/watch-and-detect, cyber-security/prove-and-comply]

@@ -6,8 +6,8 @@ seo_description: "The EU AI Act's high-risk rules now apply from 2 December 2027
 excerpt: "The Digital Omnibus moved the EU AI Act's high-risk deadline to December 2027. Here is who it applies to, which dates still stand and how UK firms should prepare."
 category: compliance
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-30
+updated: 2026-11-30
 cover: { src: /media/covers/blog/eu-ai-act-2027-deadline-uk-businesses.svg, alt: "Faceted glass shield, the AVRIX cover for the EU AI Act 2027 guide" }
 related_offerings: [ai-solutions/ai-governance-security, ai-solutions/ai-strategy-consulting]
 faqs:
