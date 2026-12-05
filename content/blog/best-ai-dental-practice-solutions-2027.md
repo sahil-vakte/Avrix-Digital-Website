@@ -19,7 +19,7 @@ faqs:
   - q: "Is an AI dental scribe a medical device in the UK?"
     a: "Under MHRA guidance developed with NHS England, tools that only produce transcripts, consultation summaries, draft referral letters or suggested codes for a clinician to review are not medical devices under current law. Tools that support diagnosis or treatment, or act without clinician review, are. The clinician remains responsible for checking every output."
   - q: "How much does AI dental software cost?"
-    a: "Pricing varies by product and practice size. Expect a set-up fee plus a monthly charge, sometimes with a per-call or per-minute element for voice. One UK AI receptionist provider publishes a range of £3,500 to set up and £300 to £600 a month. Ask for the total cost for your call volume and number of surgeries."
+    a: "Pricing varies by product and practice size. Expect a set-up fee plus a monthly charge, sometimes with a per-call or per-minute element for voice. One UK AI receptionist provider publishes set-up from £2,000 plus a monthly fee from £99, with calls, AI usage and integrations charged on top. Ask for the total cost for your call volume and number of surgeries."
   - q: "Is AI dental software GDPR compliant?"
     a: "It can be, but compliance depends on how you deploy it. Health data is special category data under UK GDPR, so you need a lawful basis and an Article 9 condition, a data protection impact assessment, a processor contract with the supplier, clear call recording notices and to know where data is stored."
 draft: false
@@ -95,7 +95,7 @@ Many practices assemble AI tools one at a time: a receptionist from one supplier
 
 ## What AI dental software costs
 
-Pricing models vary. Most combine a set-up or onboarding fee with a monthly charge per practice or per surgery. Voice products may add a per-call or per-minute element. One UK provider of AI dental receptionists [publishes a range](https://www.softomatesolutions.com/blog/ai-receptionist-dental-practices-london-uk/) of £3,500 to set up and £300 to £600 a month.
+Pricing models vary. Most combine a set-up or onboarding fee with a monthly charge per practice or per surgery. Voice products may add a per-call or per-minute element. One UK provider of AI dental receptionists [publishes prices](https://www.softomatesolutions.com/blog/ai-receptionist-dental-practices-london-uk/) from £2,000 to set up and from £99 a month, with calls, AI usage and integrations charged on top.
 
 Compare total cost against your own numbers: missed calls a week, the value of a new patient, hours spent on forms and notes. Ask suppliers for a cost based on your call volume and number of surgeries, not a headline monthly fee.
 
