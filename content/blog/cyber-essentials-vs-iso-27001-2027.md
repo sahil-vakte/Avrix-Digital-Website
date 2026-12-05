@@ -6,8 +6,8 @@ seo_description: "Cyber Essentials or ISO 27001? A plain-English 2027 comparison
 excerpt: "A plain-English comparison of Cyber Essentials and ISO 27001: what each covers, effort and cost, who asks for them, and how they work together."
 category: compliance
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-07
+updated: 2026-09-07
 cover: { src: /media/covers/blog/cyber-essentials-vs-iso-27001-2027.svg, alt: "Faceted glass shield, the AVRIX cover for the Cyber Essentials vs ISO 27001 guide" }
 related_service: cyber-essentials
 related_offerings: [cyber-security/prove-and-comply]

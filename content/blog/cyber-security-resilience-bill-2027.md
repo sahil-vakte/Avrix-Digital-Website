@@ -6,8 +6,8 @@ seo_description: "What the UK Cyber Security and Resilience Bill means for busin
 excerpt: "Who the Cyber Security and Resilience Bill brings into scope, including managed service providers, what incident reporting will require and how to prepare now."
 category: compliance
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-05
+updated: 2026-11-05
 cover: { src: /media/covers/blog/cyber-security-resilience-bill-2027.svg, alt: "Faceted glass shield, the AVRIX cover for the Cyber Security and Resilience Bill guide" }
 related_service: nis2-dora
 related_offerings: [cyber-security/prove-and-comply, cyber-security/respond-and-recover]

@@ -6,8 +6,8 @@ seo_description: "What MHRA and NHS England guidance means for AI clinical scrib
 excerpt: "When an AI scribe counts as a medical device, what NHS England's ambient scribing guidance asks of you, and how clinics can adopt scribes safely in 2027."
 category: ai
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-10-06
+updated: 2026-10-06
 cover: { src: /media/covers/blog/ai-clinical-scribes-mhra-nhs-guidance-2027.svg, alt: "Glass document with a scan line, the AVRIX cover for the AI clinical scribe guide" }
 related_offerings: [ai-solutions/industry-ai, ai-solutions/ai-governance-security]
 related_case_study: ai-clinical-documentation-fhir

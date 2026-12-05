@@ -6,8 +6,8 @@ seo_description: "What recruitment agencies need from software in 2027: ATS, CRM
 excerpt: "What recruitment and staffing agencies need from software in 2027, from ATS and CRM to compliance, AI matching and timesheets, and when to build your own."
 category: talent
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-08
+updated: 2026-09-08
 cover: { src: /media/covers/blog/recruitment-software-agencies-2027.svg, alt: "Glass profile cards with a check mark, the AVRIX cover for the recruitment software guide" }
 related_offerings: [digital-transformation/legacy-modernisation, digital-transformation/custom-software-development]
 related_case_study: recruitment-platform-modernisation

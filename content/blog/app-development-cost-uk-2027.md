@@ -6,8 +6,8 @@ seo_description: "What web and mobile app development costs in the UK in 2027, f
 excerpt: "Typical UK price ranges for web and mobile apps in 2027, from MVP to full product, what drives cost up or down, and the running costs to budget for."
 category: transformation
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-16
+updated: 2026-09-16
 cover: { src: /media/covers/blog/app-development-cost-uk-2027.svg, alt: "Glass squares rising to the upper right, the AVRIX cover for the app development cost guide" }
 related_offerings: [digital-transformation/web-mobile-app-development, digital-transformation/ux-product-design]
 faqs:

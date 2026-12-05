@@ -6,8 +6,8 @@ seo_description: "A practical cyber incident response plan structure for UK SMEs
 excerpt: "A practical incident response plan structure for UK SMEs: who does what, the first hour, ICO reporting, communications, recovery and how to test it."
 category: guides
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-06
+updated: 2026-11-06
 cover: { src: /media/covers/blog/incident-response-plan-template-uk-2027.svg, alt: "Glass document with a scan line, the AVRIX cover for the incident response plan guide" }
 related_service: incident-readiness
 related_offerings: [cyber-security/respond-and-recover]

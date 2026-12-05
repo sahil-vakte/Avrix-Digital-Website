@@ -6,8 +6,8 @@ seo_description: "How to modernise a legacy business system in 2027: the signs i
 excerpt: "The signs your legacy system is holding you back, how to choose between refactoring, rebuilding and replacing, and how to modernise without stopping the business."
 category: transformation
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-10-26
+updated: 2026-10-26
 cover: { src: /media/covers/blog/legacy-system-modernisation-2027.svg, alt: "Glass blocks stacked in a row, the AVRIX cover for the legacy modernisation guide" }
 related_offerings: [digital-transformation/legacy-modernisation, digital-transformation/cloud-modernisation]
 related_case_study: recruitment-platform-modernisation

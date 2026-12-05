@@ -6,8 +6,8 @@ seo_description: "A practical 2027 checklist for onboarding contractors and augm
 excerpt: "A practical checklist for giving contractors and augmented staff the access they need, and nothing more, from day one to their last day."
 category: talent
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-19
+updated: 2026-11-19
 cover: { src: /media/covers/blog/onboarding-contractors-securely-2027.svg, alt: "Glass padlock, the AVRIX cover for the secure contractor onboarding guide" }
 related_offerings: [professional-services/staff-augmentation, cyber-security/prove-and-comply]
 related_service: security-awareness-training

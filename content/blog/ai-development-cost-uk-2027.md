@@ -6,8 +6,8 @@ seo_description: "What drives the cost of an AI project in the UK in 2027, typic
 excerpt: "What really drives AI project costs, the difference between a pilot and production, the running costs people forget, and how to budget for AI in 2027."
 category: ai
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-10-29
+updated: 2026-10-29
 cover: { src: /media/covers/blog/ai-development-cost-uk-2027.svg, alt: "Glass squares rising to the upper right, the AVRIX cover for the AI project cost guide" }
 related_offerings: [ai-solutions/ai-strategy-consulting, ai-solutions/generative-ai-development]
 faqs:

@@ -6,8 +6,8 @@ seo_description: "Should you build an in-house development team or use a dedicat
 excerpt: "How a dedicated development team compares with hiring in-house on speed, cost, control and knowledge, and how to structure a team that hands over well."
 category: talent
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-02
+updated: 2026-09-02
 cover: { src: /media/covers/blog/dedicated-development-team-vs-in-house-2027.svg, alt: "Glass profile cards with a check mark, the AVRIX cover for the dedicated team vs in-house guide" }
 related_offerings: [professional-services/dedicated-delivery-teams, professional-services/talent-acquisition]
 faqs:

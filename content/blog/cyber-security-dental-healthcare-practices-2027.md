@@ -6,8 +6,8 @@ seo_description: "A practical 2027 cyber security checklist for UK dental and he
 excerpt: "A practical checklist for UK dental and healthcare practices covering the DSPT, patient data, ransomware, AI tools, suppliers and staff awareness in 2027."
 category: compliance
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-25
+updated: 2026-11-25
 cover: { src: /media/covers/blog/cyber-security-dental-healthcare-practices-2027.svg, alt: "Glass tooth with floating cards, the AVRIX cover for the healthcare practice cyber security guide" }
 related_service: gdpr-compliance
 related_offerings: [cyber-security/prove-and-comply, cyber-security/watch-and-detect]

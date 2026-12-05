@@ -6,8 +6,8 @@ seo_description: "Compare UK-based, nearshore and offshore development teams for
 excerpt: "How UK-based, nearshore and offshore development teams compare on cost, time zones, communication and data protection, and why blended teams often win."
 category: talent
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-12-03
+updated: 2026-12-03
 cover: { src: /media/covers/blog/nearshore-offshore-uk-development-teams-2027.svg, alt: "Glass squares joined in a network around a hub, the AVRIX cover for the nearshore vs offshore guide" }
 related_offerings: [professional-services/dedicated-delivery-teams, professional-services/staff-augmentation]
 faqs:

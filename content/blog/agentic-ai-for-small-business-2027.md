@@ -6,8 +6,8 @@ seo_description: "What agentic AI means for UK SMEs in 2027, the use cases that 
 excerpt: "What AI agents are, the SME use cases that pay back first, the risks of letting AI act on your systems, and a safe way to start in 2027."
 category: ai
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-25
+updated: 2026-09-25
 cover: { src: /media/covers/blog/agentic-ai-for-small-business-2027.svg, alt: "Glass squares joined in a network around a hub, the AVRIX cover for the agentic AI guide" }
 related_offerings: [ai-solutions/ai-agents-automation, ai-solutions/ai-strategy-consulting]
 faqs:

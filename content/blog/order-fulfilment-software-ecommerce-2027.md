@@ -6,8 +6,8 @@ seo_description: "How order fulfilment software helps UK retailers scale in 2027
 excerpt: "How order fulfilment software brings multichannel orders, stock, picking, couriers and returns into one flow for UK retailers, and when to build your own."
 category: transformation
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-17
+updated: 2026-11-17
 cover: { src: /media/covers/blog/order-fulfilment-software-ecommerce-2027.svg, alt: "Glass cubes in a row, the AVRIX cover for the order fulfilment software guide" }
 related_offerings: [digital-transformation/custom-software-development, digital-transformation/data-integration-apis]
 related_case_study: retail-commerce-fulfilment

@@ -6,8 +6,8 @@ seo_description: "The cyber threats UK businesses should plan for in 2027, from 
 excerpt: "The threats UK businesses should plan for in 2027, from AI-assisted phishing and ransomware to supply chain and deepfake fraud, and the defences that work."
 category: threats
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-24
+updated: 2026-09-24
 cover: { src: /media/covers/blog/cyber-threats-uk-business-2027.svg, alt: "Glass cross shape, the AVRIX cover for the 2027 cyber threats guide" }
 related_service: managed-detection-response
 related_offerings: [cyber-security/watch-and-detect, cyber-security/test-and-find]

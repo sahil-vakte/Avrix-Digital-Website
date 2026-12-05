@@ -6,8 +6,8 @@ seo_description: "Windows Server 2016 extended support ends on 12 January 2027. 
 excerpt: "Windows Server 2016 loses security updates on 12 January 2027. What that means for risk and insurance, your options, and how to plan the move."
 category: transformation
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-30
+updated: 2026-09-30
 cover: { src: /media/covers/blog/windows-server-2016-end-of-support-2027.svg, alt: "Glass cloud shape, the AVRIX cover for the Windows Server 2016 end of support guide" }
 related_offerings: [digital-transformation/cloud-modernisation, digital-transformation/legacy-modernisation]
 related_service: managed-security

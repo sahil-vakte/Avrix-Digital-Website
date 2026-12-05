@@ -6,8 +6,8 @@ seo_description: "When a custom learning management system beats an off-the-shel
 excerpt: "When a custom LMS beats an off-the-shelf platform, the features that matter for training providers and employers, and how AI is changing learning in 2027."
 category: transformation
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-09-21
+updated: 2026-09-21
 cover: { src: /media/covers/blog/custom-lms-development-2027.svg, alt: "Stacked glass layers, the AVRIX cover for the custom LMS guide" }
 related_offerings: [digital-transformation/custom-software-development, digital-transformation/ux-product-design]
 related_case_study: learning-management-platform

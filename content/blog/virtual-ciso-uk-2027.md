@@ -6,8 +6,8 @@ seo_description: "What a virtual CISO does, when a fractional security leader ma
 excerpt: "What a virtual CISO does, when a fractional security leader makes sense, how it compares with a full-time hire, and what to look for in 2027."
 category: guides
 author: avrix-team
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-10-23
+updated: 2026-10-23
 cover: { src: /media/covers/blog/virtual-ciso-uk-2027.svg, alt: "Glass profile cards with a check mark, the AVRIX cover for the virtual CISO guide" }
 related_service: vciso
 related_offerings: [cyber-security/prove-and-comply, professional-services/staff-augmentation]
