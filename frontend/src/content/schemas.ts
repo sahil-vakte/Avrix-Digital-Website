@@ -249,12 +249,18 @@ export const blogSchema = z.object({
   slug: text,
   title: text,
   excerpt: text.max(200),
-  category: z.enum(['threats', 'compliance', 'guides']),
+  category: z.enum(['threats', 'compliance', 'guides', 'ai', 'transformation', 'talent']),
   author: text,
   published: date,
   updated: date,
   cover: image,
-  related_service: text,
+  related_service: text.optional(),
+  related_offerings: z
+    .array(text.regex(/^[a-z-]+\/[a-z-]+$/))
+    .max(3)
+    .optional(),
+  related_case_study: text.optional(),
+  faqs: z.array(faq).optional(),
   draft: z.boolean(),
 });
 export const sectionSchema = z.object({

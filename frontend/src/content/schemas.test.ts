@@ -25,7 +25,8 @@ it('loads all content and removes unverified proof', () => {
   const c = loadContent();
   expect(c.services).toHaveLength(20);
   expect(c.industries).toHaveLength(7);
-  expect(c.posts).toHaveLength(3);
+  expect(c.posts.length).toBeGreaterThanOrEqual(3);
+  for (const p of c.posts) expect(p.related_service || p.related_offerings?.length).toBeTruthy();
   expect(c.solutions.map((s) => s.slug)).toEqual(
     c.site.show_solutions ? ['phishdrill', 'attack-surface-monitor', 'compliance-hub'] : [],
   );

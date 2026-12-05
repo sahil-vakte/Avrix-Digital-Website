@@ -126,6 +126,7 @@ export function jsonLd(route: RouteRecord) {
         publisher: provider,
       });
   }
+  if (route.kind === 'post') faqs = posts.find((p) => p.slug === route.slug)?.faqs || [];
   if (faqs.length)
     graph.push({
       '@type': 'FAQPage',

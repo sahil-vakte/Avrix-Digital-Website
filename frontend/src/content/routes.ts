@@ -92,10 +92,7 @@ export function buildRoutes(c: Content): RouteRecord[] {
       category: category.key,
       h1: category.label,
       seo_title: `${category.label} Insights | ${c.site.brand_name}`,
-      seo_description: blog.seo_description.replace(
-        'Practical guides and plain-English advice',
-        `${category.label} advice`,
-      ),
+      seo_description: `Plain-English ${category.label} guides from ${c.site.brand_name} for UK and European organisations: what is changing in 2027 and what to do next.`,
       updated: selected[0]?.updated,
       noindex: !selected.length,
     });

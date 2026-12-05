@@ -159,9 +159,18 @@ export function loadContent(): Content {
     if (!fs.existsSync(path.join(root, `assets/icons/${s.icon}.svg`)))
       throw new Error(`Missing icon ${s.icon}`);
   }
-  for (const p of data.posts)
-    if (!slugs.has(p.related_service)) throw new Error(`Unknown service ${p.related_service}`);
   const studySlugs = new Set(data.caseStudies.map((c) => c.slug));
+  const offeringKeys = new Set(data.offerings.map((o) => `${o.pillar}/${o.slug}`));
+  for (const p of data.posts) {
+    if (p.related_service && !slugs.has(p.related_service))
+      throw new Error(`Unknown service ${p.related_service} in post ${p.slug}`);
+    for (const o of p.related_offerings || [])
+      if (!offeringKeys.has(o)) throw new Error(`Unknown offering ${o} in post ${p.slug}`);
+    if (p.related_case_study && !studySlugs.has(p.related_case_study))
+      throw new Error(`Unknown case study ${p.related_case_study} in post ${p.slug}`);
+    if (!p.related_service && !p.related_offerings?.length)
+      throw new Error(`Post ${p.slug} needs related_service or related_offerings`);
+  }
   const media = (p: string) => path.join(root, 'assets', p.replace(/^\/media\//, ''));
   for (const c of data.caseStudies) {
     if (c.art && !fs.existsSync(media(c.art))) throw new Error(`Missing art ${c.art}`);

@@ -165,6 +165,9 @@ export function InsightsGrid({ count = 3 }: { count?: number }) {
     compliance: 'cyber-security',
     threats: 'waves',
     guides: 'digital-transformation',
+    ai: 'ai-solutions',
+    transformation: 'digital-transformation',
+    talent: 'professional-services',
   };
   return (
     <div className="grid cards-3 stagger insight-grid">
