@@ -128,11 +128,16 @@ for (const r of routes) {
     '</svg>',
     `<g transform="translate(72 160)">${overlay.replace(/^<svg[^>]*>|<\/svg>$/g, '')}</g></svg>`,
   );
+  // Palette PNGs keep social cards sharp at about a third of the size, so the
+  // deploy release stays under the server's upload limit as the blog grows.
+  const png = new Resvg(merged, {
+    font: { fontFiles: ['public/fonts/display.ttf'], loadSystemFonts: false },
+  })
+    .render()
+    .asPng();
   fs.writeFileSync(
     `dist/og/${ogSlug(r.path)}.png`,
-    new Resvg(merged, { font: { fontFiles: ['public/fonts/display.ttf'], loadSystemFonts: false } })
-      .render()
-      .asPng(),
+    await sharp(png).png({ palette: true, quality: 85, compressionLevel: 9 }).toBuffer(),
   );
 }
 fs.copyFileSync('dist/og/home.png', 'dist/og/default.png');
